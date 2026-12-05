@@ -1,4 +1,4 @@
-# Olá! Eu sou a Mellanie 🌷
+# Olá! Eu sou a Sunday 🌷
 
 Sou estudante de Análise e Desenvolvimento de Sistemas com foco em Desenvolvimento Front-End.
 
